@@ -25,3 +25,29 @@ Understand Javascript
 > * Event Handling
 > * Modules
 > * DOM
+
+
+NodeJS
+* runtime to execute JS outside web browser
+* compile JS into machine code
+
+NPM
+* manage JS library like maven
+* package manager
+
+NPX
+* package executer/for temp basis
+
+How a project looks like
+* command to create a react app template
+
+
+
+
+
+
+
+
+
+
+
