@@ -41,7 +41,7 @@ NPX
 How a project looks like
 * command to create a react app template
 * component communication via Props
-*
+* webpack/minify packaged code
 
 
 
